@@ -55,7 +55,7 @@ still to be confirmed.
     npm run format        # Prettier (npm run format:py: ruff format)
     npm start             # serve dist/ on $PORT (default 3000)
 
-Node 22 or later. The browser tests need Python 3.11+ with Playwright:
+Node 24. The browser tests need Python 3.11+ with Playwright:
 `pip install -r requirements-dev.txt && python3 -m playwright install chromium`. GitHub Actions runs all of it on
 every push (`.github/workflows/ci.yml`).
 
